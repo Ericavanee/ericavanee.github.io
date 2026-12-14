@@ -7,18 +7,33 @@ author_profile: true
 About
 ======
 
-Hello :\) I am Erica, currently a Ph.D. candidate in Operations Research in the Department of Management Science & Engineering (MS&E) at [Stanford University](https://www.stanford.edu/), co-advised by Prof. [Jose H. Blanchet](https://web.stanford.edu/~jblanche/) (MS&E) and Prof. [Mert Pilanci](https://stanford.edu/~pilanci/) (Electrical Engineering). My work has been shaped by close collaborations with Prof. [James Zou](https://www.james-zou.com/) and Prof. [Robert Tibshirani](https://tibshirani.su.domains/). I am grateful to be supported by the [Stanford Graduate Fellowship (SGF) in Sciences and Engineering](https://vpge.stanford.edu/fellowships-funding/sgf) via the [Koret Foundation](https://koret.org/grantees/cross-disciplinary-research-stanford-university/) and a PhD Fellowship from [Jump Trading](https://www.jumptrading.com/) in the AI/ML track. At Stanford, I am affiliated with [Stanford Center for AI Safety](https://aisafety.stanford.edu/) and [Advanced Financial Technologies Laboratory (AFTLab)](https://fintech.stanford.edu/).
+Hello :\) I am Erica, currently a Ph.D. candidate in Operations Research in the Department of Management Science & Engineering (MS&E) at [Stanford University](https://www.stanford.edu/), co-advised by Prof. [Jose H. Blanchet](https://web.stanford.edu/~jblanche/) (MS&E) and Prof. [Mert Pilanci](https://stanford.edu/~pilanci/) (Electrical Engineering).
+
+My research focuses on building reliable AI agents for strategic and economic interaction. I created **[TERMS-Bench](https://terms-bench.github.io/)**, a diagnostic benchmark for negotiation agents featured by **[Google DeepMind’s Gemma team](https://x.com/googlegemma/status/2060036593591959854)**. At Amazon, I designed and built a **price negotiation agent for Amazon Marketplace**, which has since been deployed, with a patent application underway.
+
+My work has been shaped by close collaborations with Prof. [James Zou](https://www.james-zou.com/) and Prof. [Robert Tibshirani](https://tibshirani.su.domains/). I am grateful to be supported by the [Stanford Graduate Fellowship (SGF) in Sciences and Engineering](https://vpge.stanford.edu/fellowships-funding/sgf) via the [Koret Foundation](https://koret.org/grantees/cross-disciplinary-research-stanford-university/) and a PhD Fellowship from [Jump Trading](https://www.jumptrading.com/) in the AI/ML track. At Stanford, I am affiliated with [Stanford Center for AI Safety](https://aisafety.stanford.edu/) and [Advanced Financial Technologies Laboratory (AFTLab)](https://fintech.stanford.edu/).
 
 As part of my Ph.D., I completed a co-enrolled M.S. degree in Electrical Engineering, specializing in Control & Optimization. Prior to Stanford, I earned a dual B.A. in Mathematics and Statistics from [Columbia College, Columbia University](https://www.college.columbia.edu/), graduating *summa cum laude* with honors from both departments.
 
-This past summer (2025), I interned as an Applied Scientist working on Agentic AI with [Amazon Science](https://www.amazon.science/) at the Bellevue office. This summer (2026), I interned at [Two Sigma](https://www.twosigma.com/) as a Quantitative Researcher working on post-training for alpha modeling at the New York headquarters.
+I spent summer 2025 as an Applied Scientist Intern at [Amazon Science](https://www.amazon.science/) in Bellevue. In summer 2026, I worked on post-training for alpha modeling as a Quantitative Research Intern at [Two Sigma](https://www.twosigma.com/) in New York.
+
+
+Research Highlights
+======
+**TERMS-Bench** · *2026*<br>
+I led the development of this benchmark to measure how well AI agents negotiate prices and whether they know when to walk away. Google DeepMind’s Gemma team [highlighted Gemma 4 31B’s results](https://x.com/googlegemma/status/2060036593591959854) and included TERMS-Bench in its [research and evaluation resources](https://github.com/google-gemma/awesome-gemma#research-and-evaluation).<br>
+<small>[Leaderboard](https://terms-bench.github.io/) · [Paper](https://arxiv.org/abs/2605.13909) · [DeepMind talk slides](/files/TERMS-Bench_DeepMind.pdf)</small>
+
+**Amazon Marketplace Negotiation Agent** · *2025*<br>
+At Amazon Science, I led the research and development of an AI agent that negotiates prices within marketplace constraints.<br>
+<small><span aria-hidden="true" style="color: #32965d;">●</span> **Deployed** · Patent application underway</small>
 
 
 News
 ======
 I will be back at [Google Ventures](https://www.gv.com/) giving a talk on building verifiers for agentic markets at the San Francisco headquarters on Oct. 1st, 2026!
 
-Check out out latest work: [TERMS-Bench](https://arxiv.org/pdf/2605.13909) and [leaderboard](https://terms-bench.github.io/)! TERMS-Bench introduces a new way to evaluate agentic capabilities in non- or semi-verifiable domains, where structure is loose and no native verifier exists: constructing the environment itself as the verifier. We focus on agentic negotiation, including commercial extensions such as stateful agentic procurement chains, and evaluate the most capable high-reasoning models from major providers as of May 2026.
+Check out our [TERMS-Bench paper](https://arxiv.org/pdf/2605.13909) and [leaderboard](https://terms-bench.github.io/)! TERMS-Bench introduces a new way to evaluate agentic capabilities in non- or semi-verifiable domains, where structure is loose and no native verifier exists: constructing the environment itself as the verifier. We focus on agentic negotiation, including commercial extensions such as stateful agentic procurement chains, and evaluate the most capable high-reasoning models from major providers as of May 2026.
 
 Excited to share that I received the [Jump Trading Fellowship](https://www.jumptrading.com/fellowship-program) in the AI/ML track (2026), supporting my research on reliable modern learning and agentic AI systems.
 
@@ -38,7 +53,7 @@ Feel free to reach out if you're interested in my work 🙂
 Selected Industry Projects
 ======
 * <em>Negotiation Agent for the Amazon Marketplace</em><br>
-  <small><em>Patent pending · Amazon Science, Bellevue · 2025</em></small><br>
+  <small><em>Patent application underway · Amazon Science, Bellevue · 2025</em></small><br>
   <div style="margin: 0.35em 0 0.35em 0;">
     <small>
       Designed and built end-to-end agentic AI system for strategic price negotiation in a real-world marketplace environment under business constraints.
@@ -48,7 +63,7 @@ Selected Industry Projects
   <small>
     <strong>Position:</strong> Applied Scientist Intern ·
     <strong>Role:</strong> Research and system development lead ·
-    <strong>Status:</strong> Pilot testing<br>
+    <strong>Status:</strong> Deployed<br>
     [[Post]](https://www.linkedin.com/feed/update/urn:li:activity:7378035836669546496/?originTrackingId=39kWtBmzN9ubJE7mzv327w%3D%3D)
   </small>
 
