@@ -9,24 +9,13 @@ About
 
 Hello :\) I am Erica, currently a Ph.D. candidate in Operations Research in the Department of Management Science & Engineering (MS&E) at [Stanford University](https://www.stanford.edu/), co-advised by Prof. [Jose H. Blanchet](https://web.stanford.edu/~jblanche/) (MS&E) and Prof. [Mert Pilanci](https://stanford.edu/~pilanci/) (Electrical Engineering).
 
-My research focuses on building reliable AI agents for strategic and economic interaction. I created **[TERMS-Bench](https://terms-bench.github.io/)**, a diagnostic benchmark for negotiation agents featured by **[Google DeepMind’s Gemma team](https://x.com/googlegemma/status/2060036593591959854)**. At Amazon, I designed and built a **price negotiation agent for Amazon Marketplace**, which has since been deployed, with a patent application underway.
+My research focuses on building reliable AI agents for strategic and economic interaction. I created [TERMS-Bench](https://terms-bench.github.io/), a diagnostic benchmark for negotiation agents featured by [Google DeepMind’s Gemma team](https://x.com/googlegemma/status/2060036593591959854). At Amazon, I designed and built a price negotiation agent for Amazon Marketplace, which has since been deployed, with a patent application underway.
 
 My work has been shaped by close collaborations with Prof. [James Zou](https://www.james-zou.com/) and Prof. [Robert Tibshirani](https://tibshirani.su.domains/). I am grateful to be supported by the [Stanford Graduate Fellowship (SGF) in Sciences and Engineering](https://vpge.stanford.edu/fellowships-funding/sgf) via the [Koret Foundation](https://koret.org/grantees/cross-disciplinary-research-stanford-university/) and a PhD Fellowship from [Jump Trading](https://www.jumptrading.com/) in the AI/ML track. At Stanford, I am affiliated with [Stanford Center for AI Safety](https://aisafety.stanford.edu/) and [Advanced Financial Technologies Laboratory (AFTLab)](https://fintech.stanford.edu/).
 
 As part of my Ph.D., I completed a co-enrolled M.S. degree in Electrical Engineering, specializing in Control & Optimization. Prior to Stanford, I earned a dual B.A. in Mathematics and Statistics from [Columbia College, Columbia University](https://www.college.columbia.edu/), graduating *summa cum laude* with honors from both departments.
 
 I spent summer 2025 as an Applied Scientist Intern at [Amazon Science](https://www.amazon.science/) in Bellevue. In summer 2026, I worked on post-training for alpha modeling as a Quantitative Research Intern at [Two Sigma](https://www.twosigma.com/) in New York.
-
-
-Research Highlights
-======
-**TERMS-Bench** · *2026*<br>
-I led the development of this benchmark to measure how well AI agents negotiate prices and whether they know when to walk away. Google DeepMind’s Gemma team [highlighted Gemma 4 31B’s results](https://x.com/googlegemma/status/2060036593591959854) and included TERMS-Bench in its [research and evaluation resources](https://github.com/google-gemma/awesome-gemma#research-and-evaluation).<br>
-<small>[Leaderboard](https://terms-bench.github.io/) · [Paper](https://arxiv.org/abs/2605.13909) · [DeepMind talk slides](/files/TERMS-Bench_DeepMind.pdf)</small>
-
-**Amazon Marketplace Negotiation Agent** · *2025*<br>
-At Amazon Science, I led the research and development of an AI agent that negotiates prices within marketplace constraints.<br>
-<small><span aria-hidden="true" style="color: #32965d;">●</span> **Deployed** · Patent application underway</small>
 
 
 News
