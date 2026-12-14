@@ -198,6 +198,14 @@ main{margin-top:20px}.info{padding-bottom:15px}
 .entries .work-meta{margin:4px 0 0;font-size:14px;line-height:1.46;overflow-wrap:anywhere}
 .entries .work-meta small{font-size:inherit;line-height:inherit}
 .entries .work-meta small em{display:inline-block;font:italic 15px/1.32 var(--title);color:var(--text);margin:3px 0}
+.papers .work-meta small em.venue{
+  color:var(--pine);
+  background:color-mix(in srgb,var(--sage) 53%,var(--paper));
+  border-radius:3px;
+  padding:1px 6px;
+  max-width:100%;
+  text-wrap:balance;
+}
 .entries.projects .work-meta small em{margin-top:0}
 .entries.projects .work-meta div{margin:2px 0 4px}
 .entries.projects .work-meta div small{font-size:15px}
