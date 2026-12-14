@@ -6,7 +6,7 @@
 :root.night{--paper:#1d211e;--ink:#f7f5ea;--text:#e6e6de;--muted:#bcbfb6;--rule:#434a42;--link:#ffb28e;--hair:#a26c57;color-scheme:dark}
 *{box-sizing:border-box}
 html{scroll-padding-top:32px}
-body{margin:0 auto;padding:0 40px;max-width:1032px;background:var(--paper);color:var(--text);font:16.5px/1.61 var(--body);-webkit-font-smoothing:antialiased}
+body{margin:0 auto;padding:0 clamp(24px,3vw,36px);max-width:1240px;background:var(--paper);color:var(--text);font:16.5px/1.61 var(--body);-webkit-font-smoothing:antialiased}
 p,ul,h1,h2{margin:0;padding:0}
 ul{list-style:none}
 a{color:var(--link);text-decoration:underline;text-decoration-color:var(--hair);text-decoration-thickness:1px;text-underline-offset:3px}
@@ -38,6 +38,8 @@ h2{font-size:25px;letter-spacing:-.025em;margin-bottom:18px}
 section{margin-top:43px;border-top:1px solid var(--rule);padding-top:26px}
 article p+p{margin-top:16px}
 article{text-wrap:pretty}
+article>section>p,#news li{max-width:780px}
+@media(min-width:961px){.impact{max-width:840px;text-wrap:balance}}
 #news li,.list li{position:relative;padding-left:22px;margin-top:15px}
 #news li:before,.list li:before{content:"";position:absolute;width:5px;height:5px;border-radius:50%;background:var(--hair);left:1px;top:.66em}
 #news{font-size:16px}
@@ -64,9 +66,9 @@ footer{margin:55px 0 0;border-top:1px solid var(--rule);color:var(--muted);paddi
 .footlinks{margin-bottom:15px;gap:22px;font-size:14px}
 .footlinks a:last-child:not(span a){margin-left:auto}
 @media(min-width:761px) and (max-height:675px){aside{top:14px;max-height:calc(100vh - 28px);overflow-y:auto}aside img{max-height:32vh}}
-@media(max-width:900px){body{padding:0 30px}nav{gap:23px}main{column-gap:42px}.lead{font-size:24px}}
+@media(max-width:900px){nav{gap:23px}main{column-gap:42px}.lead{font-size:24px}}
 @media(max-width:760px){
-body{max-width:680px;padding:0 23px;font-size:16px}
+body{padding:0 20px;font-size:16px}
 header{padding:14px 0;gap:18px;justify-content:space-between}
 nav{gap:8px 20px;flex-wrap:wrap;font-size:14px}
 main{margin-top:30px;display:grid;grid-template-columns:minmax(0,1fr) min(24vw,123px);column-gap:17px}
@@ -86,7 +88,7 @@ h2{font-size:23px;margin-bottom:15px}
 .entries li>em:first-child{font-size:17px}
 }
 @media(max-width:535px){
-body{padding:0 20px}
+body{padding:0 16px}
 header{display:grid;grid-template-columns:1fr auto;gap:8px}
 nav{grid-column:1/-1;grid-row:2;justify-content:space-between;gap:4px;font-size:13px}
 button{grid-column:2;grid-row:1}.mark svg{width:36px;height:30px}
