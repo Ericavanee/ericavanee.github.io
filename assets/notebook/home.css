@@ -248,7 +248,8 @@ nav{gap:clamp(14px,1.7vw,23px)}
   gap:22px;
   align-items:center;
   padding:clamp(14px,2vw,18px) clamp(12px,2vw,20px);
-  border:1px solid var(--rule);
+  border:2px solid var(--rule);
+  border-color:color-mix(in srgb,var(--rule) 85%,var(--paper));
   border-radius:5px;
   text-decoration:none;
   color:var(--ink);
