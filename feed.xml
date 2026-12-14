@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://ericavanee.github.io/</id>
+  <title>Erica Zhang — Notes</title>
+  <link rel="self" href="https://ericavanee.github.io/feed.xml"/>
+  <link rel="alternate" href="https://ericavanee.github.io/#notes"/>
+  <updated>2026-12-14T00:00:00-08:00</updated>
+  <author>
+    <name>Erica Zhang</name>
+    <uri>https://ericavanee.github.io/</uri>
+  </author>
+  <entry>
+    <id>https://ericavanee.github.io/knowledge-machines-intelligence.html</id>
+    <title>Knowledge, Machines, Intelligence</title>
+    <link href="https://ericavanee.github.io/knowledge-machines-intelligence.html"/>
+    <published>2026-08-08T00:00:00-04:00</published>
+    <updated>2026-12-14T00:00:00-08:00</updated>
+    <summary>An essay on Frege, the limits of formal languages, and what we can learn about intelligent machines.</summary>
+  </entry>
+</feed>
