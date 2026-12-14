@@ -246,7 +246,8 @@ nav{gap:clamp(14px,1.7vw,23px)}
 .note-preview span,.note-preview time{display:block}
 .note-title{font:21px/1.2 var(--title);letter-spacing:-.017em}
 .note-deck{color:var(--text);font:15px/1.45 var(--body);margin:6px 0}
-.note-preview time{font-size:13px;color:var(--muted)}
+.note-preview time,.notes-soon{font-size:13px;color:var(--muted)}
+.notes-soon{margin-top:18px}
 .papers a.work-title{text-decoration:none}
 .papers a.work-title:hover,.papers a.work-title:focus-visible,.note-preview:hover .note-title,.note-preview:focus-visible .note-title{color:var(--link);text-decoration:underline;text-decoration-color:var(--hair);text-underline-offset:4px}
 footer{display:flex;gap:20px;align-items:center}
