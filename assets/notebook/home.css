@@ -241,7 +241,22 @@ nav{gap:clamp(14px,1.7vw,23px)}
 #perspective .read-statement{display:inline-block;margin-top:14px;font-size:15px}
 #notes{margin-top:33px}
 #notes h2{margin-bottom:15px}
-.note-preview{display:grid;grid-template-columns:min(23%,145px) 1fr;gap:22px;align-items:center;text-decoration:none;color:var(--ink)}
+.note-preview{
+  position:relative;
+  display:grid;
+  grid-template-columns:min(23%,145px) minmax(0,1fr);
+  gap:22px;
+  align-items:center;
+  padding:clamp(14px,2vw,18px) clamp(12px,2vw,20px);
+  border:1px solid var(--rule);
+  border-radius:5px;
+  text-decoration:none;
+  color:var(--ink);
+}
+.note-preview+.note-preview{margin-top:14px}
+.note-preview:hover,.note-preview:focus-within{border-color:var(--hair)}
+.note-copy::after{content:"";position:absolute;inset:0}
+.note-preview .note-art{position:relative;z-index:1}
 .orbit{width:100%;display:block}
 .note-preview span,.note-preview time{display:block}
 .note-title{font:21px/1.2 var(--title);letter-spacing:-.017em}
