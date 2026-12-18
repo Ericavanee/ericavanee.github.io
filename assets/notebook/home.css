@@ -31,9 +31,9 @@ aside img{display:block;width:100%;height:auto;aspect-ratio:0.81;object-fit:cove
 aside i{width:19px;text-align:center;font:normal 16px Symbols;color:var(--muted)}
 aside .fab{font:normal 16px Brands}
 aside .ai{font:normal 19px Scholar}
-.fa-github:before{content:"\f09b"}.fa-envelope:before{content:"\f0e0"}.fa-location-dot:before{content:"\f3c5"}.fa-building-columns:before{content:"\f19c"}.fa-linkedin:before{content:"\f08c"}.fa-x-twitter:before{content:"\e61b"}.ai-google-scholar:before{content:"\e9d4"}
-.info{font-size:13px;line-height:1.7;border-top:1px solid var(--rule);padding:15px 0 0;color:var(--muted)}
-.info p{margin-bottom:6px}.info li{gap:8px;line-height:2}.info i{font-size:13px}
+.fa-github:before{content:"\f09b"}.fa-envelope:before{content:"\f0e0"}.fa-location-dot:before{content:"\f3c5"}.fa-graduation-cap:before{content:"\f19d"}.fa-linkedin:before{content:"\f08c"}.fa-x-twitter:before{content:"\e61b"}.ai-google-scholar:before{content:"\e9d4"}
+.info{font-size:12px;line-height:1.7;border-top:1px solid var(--rule);padding:15px 0 0;color:var(--muted)}
+.info p{margin-bottom:6px}.info li{gap:6px;line-height:2}.info i{font-size:13px}
 h2{font-size:25px;letter-spacing:-.025em;margin-bottom:18px}
 section{margin-top:43px;border-top:1px solid var(--rule);padding-top:26px}
 article p+p{margin-top:16px}
@@ -81,7 +81,7 @@ h1{font-size:40px}
 .accounts{display:flex;flex-wrap:wrap;gap:0 18px;margin:15px 0 10px}
 .accounts a{gap:6px;font-size:14px;min-height:34px}
 .info{display:flex;flex-wrap:wrap;gap:1px 15px;border:none;padding:0 0 18px;font-size:12.5px}
-.info p{margin:0}.info ul{display:flex;gap:12px}.info li{line-height:1.7;gap:4px}.info i{width:13px;font-size:11px}
+.info p{margin:0}.info ul{display:flex;flex-wrap:wrap;gap:2px 12px}.info li{line-height:1.7;gap:4px}.info i{width:13px;font-size:11px}
 section{margin-top:32px;padding-top:20px}
 h2{font-size:23px;margin-bottom:15px}
 #news li,.list li{padding-left:17px}
