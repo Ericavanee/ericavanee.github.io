@@ -137,9 +137,8 @@ main{margin-top:42px}
 .work-row .question:hover,.work-row .question:focus-visible{color:var(--link)}
 .work-row .question:focus-visible{outline:none}
 .work-row .question:focus-visible::after{outline:2px solid var(--link);outline-offset:2px}
-.primary-title,.second-work{color:var(--link);text-decoration:underline;text-decoration-color:var(--hair);text-underline-offset:3px;white-space:nowrap}
-.second-work{position:relative;z-index:1;padding:4px 0}
-.work-row .question:hover+.source .primary-title,.second-work:hover{text-decoration-color:currentColor}
+.primary-title{color:var(--link);text-decoration:underline;text-decoration-color:var(--hair);text-underline-offset:3px}
+.work-row .question:hover+.source .primary-title{text-decoration-color:currentColor}
 .question{display:block;font:21px/1.27 var(--title);letter-spacing:-.018em;color:var(--ink);text-wrap:pretty}
 .source{display:block;color:var(--muted);font-size:14px;line-height:1.4;margin-top:6px}
 #about{border:none;padding-top:0;margin-top:36px}
@@ -222,6 +221,7 @@ main{margin-top:20px}.info{padding-bottom:15px}
 @media(max-width:370px){.entries .work-title{font-size:16.5px}.entries .illustrated{column-gap:11px}}
 
 #questions h2{margin-bottom:5px}
+.research-venue{white-space:nowrap}
 .impact a{white-space:nowrap}
 :is(#questions,#outlook) .work-row+.work-row{border-top:1px solid var(--rule)}
 #perspective{margin-top:31px}
@@ -276,7 +276,7 @@ button.note-art{grid-row:1;align-items:center}
 
 #outlook{margin-top:35px;border:0;padding:0}
 #outlook h2{margin-bottom:10px}
-#outlook .vision{font:normal 17.5px/1.53 var(--title);margin:0 0 6px;max-width:740px}
+#outlook .vision{font:normal 17.5px/1.53 var(--title);margin:0 0 6px}
 #outlook .source{text-wrap:balance}
 #outlook .question:after{content:none}
 #outlook .question:hover{color:var(--ink)}
