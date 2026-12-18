@@ -281,4 +281,7 @@ button.note-art{grid-row:1;align-items:center}
 #outlook .question:after{content:none}
 #outlook .question:hover{color:var(--ink)}
 #outlook h3{margin:0}
+#outlook [data-outlook="institutions"]{row-gap:6px}
+.outlook-note{grid-column:2;justify-self:start;font:italic 16px/1.35 var(--title);padding:0 .15em;color:#883750;--highlight:#f9d5e1;background:linear-gradient(transparent 42%,var(--highlight) 42% 87%,transparent 87%)}
+.night .outlook-note{color:#ffdce9;--highlight:#70364e}
 @media(max-width:535px){#outlook .vision{font-size:17px}#outlook .source{font-size:13.5px}}
