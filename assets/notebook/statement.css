@@ -17,7 +17,6 @@ h1,h2,p{margin:0}
 h1,h2{color:var(--ink);font-family:var(--title);font-weight:normal;text-wrap:balance}
 h1{font-size:clamp(35px,4vw,46px);line-height:1.09;letter-spacing:-.034em}
 h2{font-size:1.52em;line-height:1.18;letter-spacing:-.02em;margin:1.6em 0 .65em}
-.byline{font-size:14px;line-height:1.5;color:var(--muted);margin:15px 0 33px;display:flex;flex-wrap:wrap;gap:3px 10px}
 .prose{font:19px/1.68 var(--title);text-wrap:pretty;overflow-wrap:break-word}
 .prose p+p{margin-top:1em}
 .prose strong{font-weight:600;color:var(--ink)}
@@ -34,7 +33,7 @@ footer{justify-content:space-between;border-bottom:0;border-top:1px solid var(--
 .statement{margin-top:65px}
 #references{font:14px/1.6 var(--body);color:var(--muted)}
 #references h2{font-size:21px}#ref1{color:inherit}
-@media(max-width:710px){body{padding:0 22px}.bar{padding:11px 0;gap:12px}.bar .name{font-size:22px}.orbit{width:100%;margin:23px auto}.prose{font-size:18px;line-height:1.58}.byline{font-size:13px;gap:3px 7px;margin:14px 0 23px}.statement{margin-top:42px}}
+@media(max-width:710px){body{padding:0 22px}.bar{padding:11px 0;gap:12px}.bar .name{font-size:22px}.orbit{width:100%;margin:23px auto}.prose{font-size:18px;line-height:1.58}.statement{margin-top:42px}}
 @media print{.bar,footer,.contents{display:none}body{padding:0}.reading{display:block}.prose{font-size:12pt}h2{break-after:avoid}}
 
 .invariants{display:block;width:100%;max-width:920px;margin:27px auto 32px}
@@ -55,3 +54,7 @@ footer{justify-content:space-between;border-bottom:0;border-top:1px solid var(--
  main canvas[tabindex]:active{cursor:grabbing}
  main canvas[tabindex]:focus-visible{outline:1px solid var(--hair);outline-offset:3px}
  .art-help{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+
+.direction-heading{font:normal 1.29em/1.2 var(--title);color:var(--ink);margin:1.6em 0 .7em;letter-spacing:-.02em;text-wrap:balance;break-after:avoid}
+.statement .contact{margin-top:1.75em}
+@media(max-width:535px){.direction-heading{font-size:1.2em}}

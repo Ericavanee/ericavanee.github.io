@@ -308,6 +308,88 @@
     };
   }
 
+
+  const outlookStudies = {
+    delegate(g) {
+      const path=g.querySelector('[data-part=trace] path'), point=traveler(g,path,4.2,'var(--oxide)');
+      const n=path.getTotalLength(), pulse=g.querySelector('[data-part=pause]');
+      return p=>{
+        set(path,{'stroke-dasharray':n,'stroke-dashoffset':n*(1-p)});
+        point(p);
+        const r=1+.25*Math.sin(p*Math.PI);
+        pulse.setAttribute('transform','translate(66 34) scale('+r+') translate(-66 -34)');
+      };
+    },
+    specialize(g) {
+      const lines=[...g.querySelectorAll('path')];
+      const move=lines.map(l=>traveler(g,l,2.9));
+      const out=[...g.querySelectorAll('g[data-part]')];
+      return p=>{
+        move.forEach((fn,k)=>fn(p*1.42-.14*(k%3)-.065*Math.floor(k/3)));
+        out.forEach((o,k)=>o.style.opacity=.22+.78*clamp(6*p-3.2-.62*k));
+      };
+    },
+    institutions(g) {
+      const leaves=g.querySelectorAll('[data-part=door] path'), entrant=g.querySelector('[data-part=new]');
+      return p=>{
+        const a=clamp(p*3);
+        leaves[0].setAttribute('transform','rotate('+(-91*a)+' 65.4 20.5)');
+        leaves[1].setAttribute('transform','rotate('+(91*a)+' 65.4 47.5)');
+        entrant.setAttribute('transform','translate('+(-48*clamp((p-.17)/.83))+' 0)');
+      };
+    },
+    knowledge(g) {
+      const paths = [...g.querySelectorAll('[data-part=exchange] path')];
+      const values = g.querySelectorAll('[data-part=values]');
+      const words = g.querySelectorAll('[data-part=words]');
+      const moves = paths.map(path => traveler(g, path, 3.2));
+      const fade = u => .42 + .58*Math.exp(-7*u*u);
+      return p => {
+        paths.forEach((path, i) => {
+          const t = 1.58*p - (i%3)*.17 - (i%2)*.22;
+          const strength = Math.sin(Math.PI*clamp(t));
+          moves[i](i%2 ? 1-t : t);
+          path.style.opacity = .32 + strength*.68;
+          path.style.strokeWidth = 1.3 + strength;
+          const row = path.dataset.row;
+          values[i].style.opacity = fade(i%2 ? 1-t : t);
+          words[row].style.opacity = fade(i%2 ? t : 1-t);
+        });
+      };
+    },
+    scale(g) {
+      const cuts = [...g.querySelectorAll('[data-part=slice]')].map(slice => {
+        const [region, edge] = slice.querySelectorAll('path');
+        const length = edge.getTotalLength();
+        edge.setAttribute('stroke-dasharray', length);
+        return t => {
+          edge.setAttribute('stroke-dashoffset', length*(1-clamp(t*1.6)));
+          region.style.opacity = clamp(2*t-1);
+        };
+      });
+      const center = g.querySelector('circle');
+      return p => {
+        cuts.forEach((draw,i) => draw(p*cuts.length-i));
+        center.style.opacity = clamp(10*p-9);
+      };
+    },
+    economy(g) {
+      const links = [...g.querySelectorAll('[data-part=trade] path')];
+      const exchanges = links.map(path => traveler(g, path, 3.35));
+      return p => {
+        exchanges.forEach((move,i) => {
+          const t = 2*p - (i%3)*.17 - (i<3 ? 0 : .65);
+          move(t);
+          links[i].style.opacity = .2 + .8*Math.sin(Math.PI*clamp(t));
+        });
+      };
+    }
+  };
+  document.querySelectorAll('[data-outlook]').forEach(row=>{
+    const button=row.querySelector('button'), svg=button.querySelector('svg');
+    wire(row,button,button.getAttribute('aria-label'),layers(svg,outlookStudies[row.dataset.outlook]));
+  });
+
   const effects={market,offers,dataset,negotiation,prior,minima,cut,sparse,branches,glyph,spread,payoff};
   document.querySelectorAll('a.plate[data-study]').forEach(link=>{
     const row=link.closest('.illustrated');

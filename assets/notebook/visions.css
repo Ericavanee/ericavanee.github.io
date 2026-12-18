@@ -1,0 +1,13 @@
+.vision-figure{margin:0 0 1.1em;user-select:none;-webkit-user-select:none;--progress:0%}
+.vision-figure canvas{width:100%;height:auto;display:block;cursor:ew-resize;touch-action:pan-y pinch-zoom}
+.vision-figure figcaption{text-align:center;color:var(--text);font:italic 17px/1.35 var(--title);text-wrap:balance;margin-top:6px}
+.vision-controls{display:flex;align-items:center;gap:9px;margin-left:-9px;padding-right:5px}
+.vision-controls .vision-play{margin:0;padding:0;width:36px;height:40px;flex:none;place-items:center;color:var(--pine)}
+.vision-controls .vision-play:hover{color:var(--link)}
+.vision-controls input{appearance:none;-webkit-appearance:none;flex:1;min-width:0;margin:0;height:36px;cursor:ew-resize;background:linear-gradient(to right,var(--rust) var(--progress),var(--rule) var(--progress)) center/100% 2px no-repeat}
+.vision-figure input:focus-visible{outline:1px solid var(--link);outline-offset:3px}
+.vision-figure input::-webkit-slider-thumb{appearance:none;width:10px;height:10px;border-radius:50%;background:var(--rust);box-shadow:0 0 0 3px var(--paper)}
+.vision-figure input::-moz-range-thumb{width:10px;height:10px;border:0;border-radius:50%;background:var(--rust);box-shadow:0 0 0 3px var(--paper)}
+@media(max-width:600px){.vision-figure figcaption{font-size:16px;min-height:2.7em}}
+@media(max-width:359px){.vision-figure figcaption{min-height:4.05em}}
+@media print{.vision-figure{display:none}}

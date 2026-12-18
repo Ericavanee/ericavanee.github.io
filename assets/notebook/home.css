@@ -223,7 +223,7 @@ main{margin-top:20px}.info{padding-bottom:15px}
 
 #questions h2{margin-bottom:5px}
 .impact a{white-space:nowrap}
-#questions .work-row+.work-row{border-top:1px solid var(--rule)}
+:is(#questions,#outlook) .work-row+.work-row{border-top:1px solid var(--rule)}
 #perspective{margin-top:31px}
 #perspective p{font-size:17.5px}
 .entries .work-meta{color:var(--muted)}
@@ -238,7 +238,7 @@ main{margin-top:20px}.info{padding-bottom:15px}
 @media(max-width:535px){.question{font-size:18px}#questions h2{margin-bottom:2px}}
 :root{--gold:var(--ochre);--rust:var(--oxide)}
 nav{gap:clamp(14px,1.7vw,23px)}
-#perspective .read-statement{display:inline-block;margin-top:14px;font-size:15px}
+:is(#perspective,#outlook) .read-statement{display:inline-block;margin-top:14px;font-size:15px}
 #notes{margin-top:33px}
 #notes h2{margin-bottom:15px}
 .note-preview{display:grid;grid-template-columns:min(23%,145px) 1fr;gap:22px;align-items:center;text-decoration:none;color:var(--ink)}
@@ -268,8 +268,17 @@ button.note-art{grid-row:1;align-items:center}
 .projects a.work-title:hover,.projects a.work-title:focus-visible,.note-copy:focus-visible .note-title{color:var(--link);text-decoration:underline;text-underline-offset:4px}
 @media print{.plate svg>g:first-of-type{opacity:1!important}.plate svg>g+g{display:none!important}}
 
-#questions .question-art{position:relative;z-index:2;display:grid;align-items:center;grid-column:1;grid-row:1;width:100%;min-width:44px;min-height:44px;padding:0;margin:0;touch-action:pan-y pinch-zoom;cursor:grab;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
-#questions .question-art:active{cursor:grabbing}
-#questions .question-art svg{pointer-events:none}
+:is(#questions,#outlook) .question-art{position:relative;z-index:2;display:grid;align-items:center;grid-column:1;grid-row:1;width:100%;min-width:44px;min-height:44px;padding:0;margin:0;touch-action:pan-y pinch-zoom;cursor:grab;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+:is(#questions,#outlook) .question-art:active{cursor:grabbing}
+:is(#questions,#outlook) .question-art svg{pointer-events:none}
 #question-art-help{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
-@media print{#questions .question-art svg>g:first-child{opacity:1!important}#questions .question-art svg>g+g{display:none!important}}
+@media print{:is(#questions,#outlook) .question-art svg>g:first-child{opacity:1!important}:is(#questions,#outlook) .question-art svg>g+g{display:none!important}}
+
+#outlook{margin-top:35px;border:0;padding:0}
+#outlook h2{margin-bottom:10px}
+#outlook .vision{font:normal 17.5px/1.53 var(--title);margin:0 0 6px;max-width:740px}
+#outlook .source{max-width:80ch}
+#outlook .question:after{content:none}
+#outlook .question:hover{color:var(--ink)}
+#outlook h3{margin:0}
+@media(max-width:535px){#outlook .vision{font-size:17px}#outlook .source{font-size:13.5px}}
