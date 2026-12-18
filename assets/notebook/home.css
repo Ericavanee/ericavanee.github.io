@@ -221,7 +221,7 @@ main{margin-top:20px}.info{padding-bottom:15px}
 @media(max-width:370px){.entries .work-title{font-size:16.5px}.entries .illustrated{column-gap:11px}}
 
 #questions h2{margin-bottom:5px}
-.research-venue{white-space:nowrap}
+.research-venue{white-space:nowrap;color:var(--pine)}
 .impact a{white-space:nowrap}
 :is(#questions,#outlook) .work-row+.work-row{border-top:1px solid var(--rule)}
 #perspective{margin-top:31px}
