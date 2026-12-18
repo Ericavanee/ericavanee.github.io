@@ -2,7 +2,7 @@
 @font-face{font-family:Brands;src:url(/assets/webfonts/fa-brands-400.woff2) format('woff2')}
 @font-face{font-family:Symbols;src:url(/assets/webfonts/fa-solid-900.woff2) format('woff2')}
 @font-face{font-family:Scholar;src:url(/assets/fonts/academicons.woff) format('woff')}
-:root{--paper:#fcfbf7;--ink:#222622;--text:#343632;--muted:#63665f;--rule:#dbdcd4;--link:#943e23;--hair:#c38f79;--title:"Iowan Old Style",Georgia,serif;--body:"Helvetica Neue",Arial,sans-serif;--aside:160px}
+:root{--paper:#fcfbf7;--ink:#222622;--text:#343632;--muted:#63665f;--rule:#dbdcd4;--link:#943e23;--hair:#c38f79;--title:"Iowan Old Style",Georgia,serif;--body:"Helvetica Neue",Arial,sans-serif;--aside:170px}
 :root.night{--paper:#1d211e;--ink:#f7f5ea;--text:#e6e6de;--muted:#bcbfb6;--rule:#434a42;--link:#ffb28e;--hair:#a26c57;color-scheme:dark}
 *{box-sizing:border-box}
 html{scroll-padding-top:32px}
@@ -19,7 +19,7 @@ nav a,.accounts a{color:var(--text);text-decoration:none}
 nav a:hover,.accounts a:hover,.accounts a:hover i,button:hover{color:var(--link)}
 button{background:none;padding:8px;margin:0 -8px 0 auto;border:0;color:var(--muted);display:grid;cursor:pointer}
 .mark{display:flex}
-main{display:grid;grid-template-columns:minmax(0,1fr) var(--aside);column-gap:clamp(45px,7vw,94px);margin-top:49px;align-items:start}
+main{display:grid;grid-template-columns:minmax(0,1fr) var(--aside);column-gap:clamp(35px,7vw - 10px,84px);margin-top:49px;align-items:start}
 .intro,article{grid-column:1}
 h1,h2{font:normal 48px/1.16 var(--title);letter-spacing:-.04em;color:var(--ink)}
 h1{margin-left:-1.5px}
@@ -32,8 +32,8 @@ aside i{width:19px;text-align:center;font:normal 16px Symbols;color:var(--muted)
 aside .fab{font:normal 16px Brands}
 aside .ai{font:normal 19px Scholar}
 .fa-github:before{content:"\f09b"}.fa-envelope:before{content:"\f0e0"}.fa-location-dot:before{content:"\f3c5"}.fa-graduation-cap:before{content:"\f19d"}.fa-linkedin:before{content:"\f08c"}.fa-x-twitter:before{content:"\e61b"}.ai-google-scholar:before{content:"\e9d4"}
-.info{font-size:12px;line-height:1.7;border-top:1px solid var(--rule);padding:15px 0 0;color:var(--muted)}
-.info p{margin-bottom:6px}.info li{gap:6px;line-height:2}.info i{font-size:13px}
+.info{font-size:13px;line-height:1.7;border-top:1px solid var(--rule);padding:15px 0 0;color:var(--muted)}
+.info p{margin-bottom:6px}.info li{gap:8px;line-height:2}.info i{font-size:14px}
 h2{font-size:25px;letter-spacing:-.025em;margin-bottom:18px}
 section{margin-top:43px;border-top:1px solid var(--rule);padding-top:26px}
 article p+p{margin-top:16px}
@@ -80,7 +80,7 @@ h1{font-size:40px}
 .profile,article{grid-column:1/-1}
 .accounts{display:flex;flex-wrap:wrap;gap:0 18px;margin:15px 0 10px}
 .accounts a{gap:6px;font-size:14px;min-height:34px}
-.info{display:flex;flex-wrap:wrap;gap:1px 15px;border:none;padding:0 0 18px;font-size:12.5px}
+.info{display:flex;flex-wrap:wrap;gap:1px 15px;border:none;padding:0 0 18px}
 .info p{margin:0}.info ul{display:flex;flex-wrap:wrap;gap:2px 12px}.info li{line-height:1.7;gap:4px}.info i{width:13px;font-size:11px}
 section{margin-top:32px;padding-top:20px}
 h2{font-size:23px;margin-bottom:15px}
@@ -196,14 +196,15 @@ main{margin-top:20px}.info{padding-bottom:15px}
 .entries .work-title{display:block;font:normal 17.5px/1.3 var(--title);letter-spacing:-.01em;color:var(--ink);text-wrap:balance}
 .entries .work-meta{margin:4px 0 0;font-size:14px;line-height:1.46;overflow-wrap:anywhere}
 .entries .work-meta small{font-size:inherit;line-height:inherit}
-.entries .work-meta small em{display:inline-block;font:italic 15px/1.32 var(--title);color:var(--text);margin:3px 0}
+.entries .work-meta small em,.research-venue{display:inline-block;font:italic 15px/1.32 var(--title)}
+.entries .work-meta small em{color:var(--text);margin:3px 0}
 .papers .work-meta small em.venue,.research-venue{
   color:var(--pine);
   background:color-mix(in srgb,var(--sage) 53%,var(--paper));
   border-radius:3px;
+  padding:1px 6px;
 }
 .papers .work-meta small em.venue{
-  padding:1px 6px;
   max-width:100%;
   text-wrap:balance;
 }
@@ -225,7 +226,7 @@ main{margin-top:20px}.info{padding-bottom:15px}
 @media(max-width:370px){.entries .work-title{font-size:16.5px}.entries .illustrated{column-gap:11px}}
 
 #questions h2{margin-bottom:5px}
-.research-venue{white-space:nowrap;padding:1px 4px;font-style:italic}
+.research-venue{white-space:nowrap}
 .impact a{white-space:nowrap}
 :is(#questions,#outlook) .work-row+.work-row{border-top:1px solid var(--rule)}
 #perspective{margin-top:31px}
